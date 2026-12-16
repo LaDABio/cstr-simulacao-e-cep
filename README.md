@@ -120,7 +120,7 @@ MacGregor (2001).
     vies_sensorT (sensor de temperatura descalibrado).
   - Secao 2: calcula o deslocamento medio de T, Ca e Fc durante cada
     perturbacao, em unidades da variavel e em desvios-padrao da Fase I.
-  - Secao 3: validacao do modelo contra a Figura 7 do artigo (so malha
+  - Secao 3: validacao do modelo com os valores nominais do artigo (so malha
     de T ativa, vies de +1 K no sensor, phi do artigo).
   - Secao 4: teste de sensibilidade a energia de ativacao (E/R x 1; 1,5;
     2 e 3), com as duas malhas ativas ("on") e so a malha de T ("off").
