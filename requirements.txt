@@ -1,0 +1,9 @@
+# Dependências para rodar Simulacao_CSTR.ipynb e CEP_CSTR.ipynb
+# Testado com Python 3.10+ (versões abaixo são os mínimos exigidos)
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+openpyxl>=3.1      # leitura/escrita dos arquivos .xlsx
+notebook>=7.0      # para abrir e executar os .ipynb (pode ser trocado por jupyterlab)
+ipykernel>=6.25
